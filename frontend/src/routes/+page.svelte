@@ -14,7 +14,7 @@
 	let events = $state<EventItem[]>([]);
 	let alumniNews = $state<AlumniNewsItem[]>([]);
 	let grants = $state<GrantItem[]>([]);
-	const grantsForwardUrl = 'https://www.grantforward.com/';
+	const grantForwardUrl = 'https://www.grantforward.com/';
 
 	// Running projects = funding-opportunities with status RUNNING pulled from the grants management system
 	const runningProjects = $derived(grants.filter((g) => g.status === 'RUNNING'));
@@ -298,11 +298,11 @@
 			<h2 class="hp-section-title">Internal Funding Opportunities</h2>
 		</div>
 		{#if internalGrants.length === 0}
-			<a class="hp-fallback-card" href={grantsForwardUrl} target="_blank" rel="noopener noreferrer">
+			<a class="hp-fallback-card" href={grantForwardUrl} target="_blank" rel="noopener noreferrer">
 				<span class="hp-fallback-eyebrow">External funding database</span>
-				<strong>Explore GrantsForward</strong>
+				<strong>Explore GrantForward</strong>
 				<span>Browse current funding opportunities while internal funding updates are being prepared.</span>
-				<span class="hp-fallback-action">Open GrantsForward →</span>
+				<span class="hp-fallback-action">Open GrantForward →</span>
 			</a>
 		{:else}
 			<div class="hp-grant-list">
@@ -354,11 +354,11 @@
 		</div>
 
 		{#if grants.length === 0}
-			<a class="hp-fallback-card" href={grantsForwardUrl} target="_blank" rel="noopener noreferrer">
+			<a class="hp-fallback-card" href={grantForwardUrl} target="_blank" rel="noopener noreferrer">
 				<span class="hp-fallback-eyebrow">External funding database</span>
-				<strong>Explore GrantsForward</strong>
+				<strong>Explore GrantForward</strong>
 				<span>Browse current funding opportunities while new UZ funding opportunities are being prepared.</span>
-				<span class="hp-fallback-action">Open GrantsForward →</span>
+				<span class="hp-fallback-action">Open GrantForward →</span>
 			</a>
 		{:else}
 			<div class="hp-grant-list">

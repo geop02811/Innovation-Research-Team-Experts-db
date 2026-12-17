@@ -4,7 +4,7 @@
 	import type { GrantItem } from '$lib/auth/auth.service';
 
 	const API_BASE_URL = '';
-	const grantsForwardUrl = 'https://www.grantsforward.com/';
+	const grantForwardUrl = 'https://www.grantforward.com/';
 
 	let grants = $state<GrantItem[]>([]);
 	let loadError = $state('');
@@ -240,11 +240,11 @@
 						<button type="button" onclick={clearFilters}>Clear filters</button>
 					</div>
 				{:else}
-					<a class="gp-fallback-card" href={grantsForwardUrl} target="_blank" rel="noopener noreferrer">
+					<a class="gp-fallback-card" href={grantForwardUrl} target="_blank" rel="noopener noreferrer">
 						<span class="gp-fallback-eyebrow">External funding database</span>
-						<strong>Explore GrantsForward</strong>
+						<strong>Explore GrantForward</strong>
 						<span>Browse current funding opportunities while this list is being updated.</span>
-						<span class="gp-fallback-action">Open GrantsForward →</span>
+						<span class="gp-fallback-action">Open GrantForward →</span>
 					</a>
 				{/if}
 			{:else}
